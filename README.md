@@ -3,6 +3,8 @@
 This repo contains a small MySQL-based analysis of a course platform’s **student conversion funnel**.  
 The main goal is to understand how students move from **registration → first engagement → first purchase** and how long each step takes.
 
+**Data source**: anonymized learning data from the *365 Data Science* course platform.
+
 ### Project structure
 
 - **`db_student_engagement.sql`**: MySQL dump that bootstraps the demo database:
